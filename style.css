@@ -1,0 +1,71 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    font-family: 'Georgia', serif; /* Image jaisa font look dene ke liye */
+}
+
+.card-container {
+    width: 350px;
+    background-color: #d1d1d1; /* Light grey background */
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    text-align: left;
+    
+    /* Diamond Border Styling */
+    border: 15px solid;
+    border-image-source: radial-gradient(circle, #ff9800 40%, #ffc107 100%);
+    border-image-slice: 30;
+    border-image-repeat: round;
+    /* Screenshot jaisa exact pattern pane ke liye hum border-image ka use karte hain */
+    border-style: solid;
+    border-image: repeating-linear-gradient(45deg, #f39c12, #f39c12 10px, #e67e22 10px, #e67e22 20px) 20;
+}
+
+.image-box {
+    background-color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.image-box img {
+    max-width: 100%;
+    height: auto;
+}
+
+.title {
+    font-size: 24px;
+    color: #000;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.description {
+    height: 100px; /* Scrollbar tabhi ayega jab text is height se zyada ho */
+    overflow-y: scroll; /* Sirf vertical scroll dikhane ke liye */
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+    padding-right: 10px;
+    margin-bottom: 15px;
+}
+
+/* Scrollbar ko styling dena (Optional) */
+.description::-webkit-scrollbar {
+    width: 8px;
+}
+
+.description::-webkit-scrollbar-thumb {
+    background: #ccc;
+    border-radius: 4px;
+}
+
+.price {
+    font-size: 18px;
+    font-weight: bold;
+    color: #000;
+}
